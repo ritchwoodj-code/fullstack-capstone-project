@@ -1,0 +1,15 @@
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f4068 0%, #162447 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.landing-page .overlay { padding: 40px 20px; max-width: 720px; }
+.landing-page h1 { font-size: 3rem; margin-bottom: 16px; letter-spacing: -0.02em; }
+.landing-page .tagline { font-size: 1.25rem; opacity: 0.9; margin-bottom: 32px; }
+.landing-page .btn-primary { background: #51FFB6; border: none; color: #0a0a0a; padding: 12px 36px; font-weight: 600; }
+.landing-page .btn-primary:hover { background: #3deea2; }

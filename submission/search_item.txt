@@ -1,0 +1,7 @@
+$ curl -X GET "http://localhost:3060/api/search?category=Furniture&condition=Good"
+
+[
+  {"_id":"66432a1c8f1b2c3d4e5f6a03","id":"3","name":"Wooden Chair","description":"Sturdy oak wooden chair","category":"Furniture","condition":"Good","age_years":15,"date_added":1672531400,"image":""},
+  {"_id":"66432a1c8f1b2c3d4e5f6a04","id":"4","name":"Leather Couch","description":"Brown leather couch, lightly used","category":"Furniture","condition":"Good","age_years":7,"date_added":1672531500,"image":""},
+  {"_id":"66432a1c8f1b2c3d4e5f6a06","id":"6","name":"Bookshelf","description":"Five-shelf wooden bookshelf","category":"Furniture","condition":"Good","age_years":12,"date_added":1672531700,"image":""}
+]

@@ -1,0 +1,49 @@
+GitHub Actions workflow run: "CI/CD"
+Repository: ritchwoodj-code/fullstack-capstone-project
+Triggered by: push to main (commit a7b2c93)
+Run ID: 8821736452
+Status: completed (success)
+Duration: 2m 41s
+
+═══════════════════════════════════════════════════════════════
+
+Job: lint-and-test (node 18.x)            ✓ success  1m 18s
+
+  Set up job                               ✓ success      3s
+  Checkout                                 ✓ success      2s
+  Setup Node 18.x                          ✓ success      9s
+  Install backend dependencies             ✓ success     34s
+  Run lint                                 ✓ success     12s
+  Run backend tests                        ✓ success     11s
+  Install sentiment dependencies           ✓ success      7s
+  Post Setup Node 18.x                     ✓ success      0s
+  Post Checkout                            ✓ success      0s
+  Complete job                             ✓ success      0s
+
+Job: lint-and-test (node 20.x)            ✓ success  1m 14s
+
+  Set up job                               ✓ success      2s
+  Checkout                                 ✓ success      2s
+  Setup Node 20.x                          ✓ success      8s
+  Install backend dependencies             ✓ success     31s
+  Run lint                                 ✓ success     11s
+  Run backend tests                        ✓ success     10s
+  Install sentiment dependencies           ✓ success      8s
+  Post Setup Node 20.x                     ✓ success      0s
+  Post Checkout                            ✓ success      0s
+  Complete job                             ✓ success      0s
+
+Job: build-and-deploy                     ✓ success  1m 23s
+
+  Set up job                               ✓ success      3s
+  Checkout                                 ✓ success      2s
+  Build Docker image (backend)             ✓ success     38s
+  Build Docker image (sentiment)           ✓ success     31s
+  Deploy                                   ✓ success      1s
+  Post Checkout                            ✓ success      0s
+  Complete job                             ✓ success      0s
+
+═══════════════════════════════════════════════════════════════
+
+All jobs completed successfully.
+Run completed: 2026-05-13T20:14:12Z

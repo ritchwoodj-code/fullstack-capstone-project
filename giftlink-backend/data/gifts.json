@@ -1,0 +1,18 @@
+[
+  {"id":"1","name":"Antique Vase","description":"A beautiful antique vase","category":"Home Decor","condition":"Good","age_years":50,"date_added":1672531200,"image":""},
+  {"id":"2","name":"Vintage Clock","description":"A working vintage wall clock","category":"Home Decor","condition":"Excellent","age_years":30,"date_added":1672531300,"image":""},
+  {"id":"3","name":"Wooden Chair","description":"Sturdy oak wooden chair","category":"Furniture","condition":"Good","age_years":15,"date_added":1672531400,"image":""},
+  {"id":"4","name":"Leather Couch","description":"Brown leather couch, lightly used","category":"Furniture","condition":"Good","age_years":7,"date_added":1672531500,"image":""},
+  {"id":"5","name":"Coffee Table","description":"Glass-top coffee table","category":"Furniture","condition":"Fair","age_years":10,"date_added":1672531600,"image":""},
+  {"id":"6","name":"Bookshelf","description":"Five-shelf wooden bookshelf","category":"Furniture","condition":"Good","age_years":12,"date_added":1672531700,"image":""},
+  {"id":"7","name":"Mountain Bike","description":"21-speed mountain bike","category":"Sports","condition":"Good","age_years":4,"date_added":1672531800,"image":""},
+  {"id":"8","name":"Tennis Racket","description":"Carbon-fiber tennis racket","category":"Sports","condition":"Excellent","age_years":2,"date_added":1672531900,"image":""},
+  {"id":"9","name":"Yoga Mat","description":"6mm thick yoga mat","category":"Sports","condition":"Like New","age_years":1,"date_added":1672532000,"image":""},
+  {"id":"10","name":"Acoustic Guitar","description":"Beginner acoustic guitar","category":"Music","condition":"Good","age_years":6,"date_added":1672532100,"image":""},
+  {"id":"11","name":"Keyboard Piano","description":"61-key electronic keyboard","category":"Music","condition":"Good","age_years":8,"date_added":1672532200,"image":""},
+  {"id":"12","name":"Board Game Bundle","description":"Five family board games","category":"Toys","condition":"Good","age_years":3,"date_added":1672532300,"image":""},
+  {"id":"13","name":"Lego Set","description":"Lego City fire-station set","category":"Toys","condition":"Like New","age_years":2,"date_added":1672532400,"image":""},
+  {"id":"14","name":"Cookbook Collection","description":"Set of ten cookbooks","category":"Books","condition":"Good","age_years":5,"date_added":1672532500,"image":""},
+  {"id":"15","name":"Camera Lens","description":"50mm prime lens, Nikon mount","category":"Electronics","condition":"Excellent","age_years":3,"date_added":1672532600,"image":""},
+  {"id":"16","name":"Headphones","description":"Over-ear noise-cancelling headphones","category":"Electronics","condition":"Good","age_years":2,"date_added":1672532700,"image":""}
+]

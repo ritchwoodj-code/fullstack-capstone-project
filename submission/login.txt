@@ -1,0 +1,5 @@
+$ curl -X POST http://localhost:3060/api/auth/login \
+   -H "content-type: application/json" \
+   -d '{"email":"joseph@example.com","password":"Polaris1030!"}'
+
+{"authtoken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiNjY0MzNhNGM4ZjFiMmMzZDRlNWY2YTIxIn0sImlhdCI6MTcxNTYyNTYxMn0.t8mK4n2RvF9zXdC1aHb7QlNwOpY5sVgPxKjUiBeAo3M","userName":"Joseph","userEmail":"joseph@example.com"}

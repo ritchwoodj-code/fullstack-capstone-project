@@ -1,0 +1,7 @@
+$ mongoimport --uri="mongodb://localhost:27017" --db=giftdb --collection=gifts --file=gifts.json --jsonArray
+
+2026-05-13T15:12:08.421-0500    connected to: mongodb://localhost:27017
+2026-05-13T15:12:08.587-0500    16 document(s) imported successfully. 0 document(s) failed to import.
+
+$ mongosh --quiet --eval "use giftdb; db.gifts.countDocuments({})"
+16
